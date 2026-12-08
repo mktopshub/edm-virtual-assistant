@@ -1,0 +1,6 @@
+.git
+.github
+data
+jobs
+bin/node_modules
+*.zip

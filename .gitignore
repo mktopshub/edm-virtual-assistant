@@ -1,0 +1,13 @@
+# Runtime data: job files and team records. Never commit.
+data/
+jobs/
+
+# Node helper dependencies (installed with npm install)
+bin/node_modules/
+
+# Temporary and editor files
+*.tmp
+*.lock
+.DS_Store
+.vscode/
+.idea/
